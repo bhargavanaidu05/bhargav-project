@@ -1,0 +1,5 @@
+| Student_ID | Name  | Department | Year | Gender | Semester | Attendance (%) | Marks (%) | CGPA |
+| ---------- | ----- | ---------- | ---- | ------ | -------- | -------------- | --------- | ---- |
+| S101       | Asha  | CSE        | 3    | F      | 5        | 92             | 85        | 8.7  |
+| S102       | Raj   | ECE        | 3    | M      | 5        | 78             | 74        | 7.5  |
+| S103       | Priya | ME         | 3    | F      | 5        | 88             | 82        | 8.3  |

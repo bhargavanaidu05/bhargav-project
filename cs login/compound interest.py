@@ -1,0 +1,5 @@
+p=float(input("enter principle amount:"))
+t=float(input("enter no of years:"))
+r=float(input("enter the rate of interest:"))
+ci=p*(pow((1+r/100),t))
+print(f"compound interest is:{ci}")
